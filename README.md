@@ -49,3 +49,5 @@ cd 3Jenkins1EFS
 # 2. Inicializar y desplegar toda la infraestructura
 terraform init
 terraform apply
+
+# 3. Una vez hecho el apply desde logs obtenemos la contraseña de Jenkins y creamos los agentes desde nodes, por último almacenamos los secretos en aws de estos #nodes y añadimos el arn a tfvars
