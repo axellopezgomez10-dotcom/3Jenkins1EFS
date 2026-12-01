@@ -193,10 +193,10 @@ ecs = {
   }
 
   agent_secrets = {
-    agent-1 = "arn:aws:secretsmanager:eu-west-1:864981728359:secret:jenkins/agent-1-kEkqL4"
-    agent-2 = "arn:aws:secretsmanager:eu-west-1:864981728359:secret:jenkins/agent-2-ietIYf"
-    agent-3 = "arn:aws:secretsmanager:eu-west-1:864981728359:secret:jenkins/agent-3-CN0J1g"
-    agent-4 = "arn:aws:secretsmanager:eu-west-1:864981728359:secret:jenkins/agent-4-sVftol"
+    agent-1 = "xxxxxxxxxxx"
+    agent-2 = "xxxxxxxxxxx"
+    agent-3 = "xxxxxxxxxxx"
+    agent-4 = "xxxxxxxxxxx"
   }
 }
 
